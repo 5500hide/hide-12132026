@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta name="robots" content="noindex,nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>のむさんの英会話トレーナー</title>
@@ -49,6 +48,20 @@ h1{font-size:20px;margin:4px 0 0}
 .steps span{font-size:12px;padding:3px 10px;border-radius:20px;background:var(--line);color:var(--sub)}
 .steps span.on{background:var(--pri);color:#fff}
 .center{text-align:center}
+.pcard{padding:12px 14px}
+.pcard .big{font-size:25px;margin:4px 0}
+.pcard .jabox{font-size:19px!important;padding:8px 10px;margin-top:8px;line-height:1.35}
+.pcard .speaker{width:54px;height:54px;font-size:26px;margin:4px auto}
+.pcard .steps{margin-bottom:2px}
+.pcard .spk2{margin:2px 0}
+.pcard .spk2,.pcard .spk2.lg{flex-direction:row;gap:6px;margin:2px auto}
+.pcard .spk2 .mini,.pcard .spk2 .mini.lg{padding:4px 10px;font-size:11px}
+.pnav .btn{padding:13px 12px}
+.glbox{margin-top:8px;display:flex;flex-wrap:wrap;gap:4px 6px;justify-content:center}
+.gl{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:2px 8px;line-height:1.4;color:var(--ink)}
+.gl b{color:var(--pri);margin-right:4px}
+.gl i{font-style:normal;font-size:10px;background:var(--pri2);color:var(--pri);border-radius:6px;padding:0 5px;margin-right:4px}
+.pnav{position:sticky;bottom:8px;background:var(--bg);padding:6px 0;z-index:5}
 .lvb{display:inline-block;font-size:12px;font-weight:700;color:#fff;border-radius:20px;padding:1px 10px}
 .chips{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .chip{appearance:none;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:11px 8px;font-size:15px;font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;line-height:1.3}
@@ -167,6 +180,8 @@ const LVN={1:"入門",2:"初級",3:"初中級",4:"中級",5:"中上級",6:"上�
 const LVC={1:"#2f9e6b",2:"#1a9aa6",3:"#2f6df6",4:"#7a5af8",5:"#d99a00",6:"#e8702a",7:"#c0392b"};
 
 const $=s=>document.querySelector(s);
+const WD={"able":"形|できる","aboard":"副|乗って","abroad":"副|海外で","absolutely":"副|まったく","accept":"動|受け入れる","according":"副|〜によると","account":"名|口座","across":"前|〜を横切って","actually":"副|実は","address":"名|住所","advance":"名|前もって","advantage":"名|利点","advice":"名|助言","advised":"動|助言した","afford":"動|〜する余裕がある","afraid":"形|恐れて","against":"前|〜に反して","agenda":"名|議題","agree":"動|賛成する","agreed":"動|賛成した","ahead":"副|先に","alarm":"名|目覚まし・警報","allergic":"形|アレルギーの","allow":"動|許す","allowed":"動|許された","almost":"副|ほとんど","alone":"形|ひとりで","already":"副|すでに","amazing":"形|すばらしい","ambulance":"名|救急車","angry":"形|怒った","ankle":"名|足首","announce":"動|発表する","announced":"動|発表した","anxious":"形|心配で","anymore":"副|もう〜ない","anyone":"代|だれか","anything":"代|何か","anyway":"副|とにかく","anywhere":"副|どこでも","apartment":"名|アパート","apologize":"動|謝る","apology":"名|謝罪","apologies":"名|謝罪","apparently":"副|どうやら","appointment":"名|約束・予約","appreciate":"動|感謝する","approach":"名|方法","argue":"動|言い争う","arrive":"動|到着する","arrived":"動|到着した","arrives":"動|到着する","assist":"動|手伝う","assume":"動|〜と思う","attend":"動|出席する","attention":"名|注意","autumn":"名|秋","available":"形|利用できる","aware":"形|気づいて","barely":"副|かろうじて","battery":"名|電池","beat":"動|打ち負かす","beautiful":"形|美しい","because":"接|なぜなら","before":"前|〜の前に","beg":"動|頼み込む","begin":"動|始める","behalf":"名|代わり","behind":"前|〜の後ろに","being":"動|〜であること","believe":"動|信じる","besides":"副|そのうえ","better":"形|より良い","between":"前|〜の間に","beyond":"前|〜を超えて","bike":"名|自転車","bill":"名|請求書・紙幣","birthday":"名|誕生日","bit":"名|少し","bite":"動|かむ","bitter":"形|苦い","blanket":"名|毛布","bless":"動|祝福する","bored":"形|退屈した","born":"動|生まれた","borrow":"動|借りる","boss":"名|上司","both":"代|両方","bother":"動|悩ませる","bought":"動|買った","bound":"形|〜する運命の","break":"動|壊す・休む","breakfast":"名|朝食","bridge":"名|橋","bright":"形|明るい","bring":"動|持ってくる","broken":"形|壊れた","budget":"名|予算","building":"名|建物","burning":"形|燃えている","business":"名|仕事・商売","busy":"形|忙しい","cancel":"動|取り消す","canceled":"動|取り消した","careful":"形|注意深い","carefully":"副|注意深く","carry":"動|運ぶ","case":"名|場合","cash":"名|現金","catch":"動|つかまえる","caught":"動|つかまえた","celebrate":"動|祝う","challenge":"名|挑戦","chance":"名|機会","change":"動|変える","changed":"動|変わった","charge":"名|料金","charger":"名|充電器","cheap":"形|安い","cheaper":"形|より安い","check":"動|確認する","checkout":"名|会計","cheer":"動|元気づける","cheers":"感|乾杯","choice":"名|選択","choose":"動|選ぶ","circumstances":"名|状況","claim":"動|主張する","clarify":"動|はっきりさせる","clean":"形|きれいな","clear":"形|明らかな","climate":"名|気候","close":"動|閉める","closed":"形|閉まった","cloudy":"形|くもりの","colleague":"名|同僚","comfortable":"形|快適な","comment":"名|意見","committed":"形|熱心な","common":"形|ふつうの","company":"名|会社","compared":"動|比べた","complaining":"動|不満を言う","completely":"副|完全に","compromise":"名|妥協","concentrate":"動|集中する","concern":"名|心配","concerned":"形|心配して","concerns":"名|心配事","conclusion":"名|結論","condolences":"名|お悔やみ","confidential":"形|機密の","confirm":"動|確認する","congratulations":"感|おめでとう","connect":"動|つなぐ","considerate":"形|思いやりのある","consideration":"名|考慮","considering":"前|〜を考えると","contact":"動|連絡する","continued":"動|続けた","contrary":"名|反対","convenience":"名|便利さ","convenient":"形|便利な","convinced":"形|確信して","cook":"動|料理する","cooked":"動|料理した","cooperation":"名|協力","corner":"名|角","cost":"動|費用がかかる","costs":"名|費用","cough":"名|せき","count":"動|数える","counter":"名|カウンター","course":"名|もちろん","cover":"動|おおう","crowded":"形|混んだ","cry":"動|泣く","crying":"動|泣いている","dangerous":"形|危険な","dark":"形|暗い","date":"名|日付","deadline":"名|締め切り","deal":"名|取引","decide":"動|決める","decided":"動|決めた","decision":"名|決定","declare":"動|宣言する","decline":"動|断る","declined":"動|断った","deeply":"副|深く","delay":"名|遅れ","delayed":"形|遅れた","delicious":"形|おいしい","delighted":"形|大喜びの","deliver":"動|届ける","delivered":"動|届けた","delivery":"名|配達","depending":"動|〜しだいで","depends":"動|〜しだいだ","deposit":"名|頭金","desk":"名|机","despite":"前|〜にもかかわらず","dessert":"名|デザート","details":"名|詳細","determined":"形|決意した","diet":"名|ダイエット","difference":"名|違い","different":"形|異なる","difficult":"形|難しい","dinner":"名|夕食","disagree":"動|反対する","disappointed":"形|がっかりした","disaster":"名|災難","disclose":"動|明かす","discount":"名|割引","discuss":"動|話し合う","dish":"名|料理・皿","dizzy":"形|めまいがする","doctor":"名|医者","document":"名|書類","dollars":"名|ドル","done":"動|終わった","double":"形|2倍の","doubt":"名|疑い","draw":"動|描く","dress":"名|服","drink":"動|飲む","drive":"動|運転する","driving":"動|運転する","drop":"動|落とす","dropped":"動|落とした","due":"形|〜する予定の","dying":"動|死にかけている","each":"形|それぞれの","eager":"形|熱心な","earlier":"副|もっと早く","early":"形|早い","easier":"形|より簡単な","easy":"形|簡単な","eaten":"動|食べた","effort":"名|努力","either":"副|〜もまた(ない)","elevator":"名|エレベーター","else":"副|ほかに","email":"名|電子メール","emergency":"名|緊急事態","enjoy":"動|楽しむ","enjoyed":"動|楽しんだ","enough":"形|十分な","entrance":"名|入口","error":"名|間違い","evening":"名|夕方","event":"名|行事","everyone":"代|みんな","everything":"代|すべて","exactly":"副|まさに","exam":"名|試験","example":"名|例","excellent":"形|すばらしい","exchange":"動|交換する","excited":"形|わくわくした","excuse":"名|言い訳","exercise":"名|運動","exit":"名|出口","expect":"動|予想する","expected":"動|予想した","expecting":"動|期待している","expenses":"名|経費","expensive":"形|高価な","experience":"名|経験","explain":"動|説明する","express":"動|表現する","extend":"動|延ばす","extra":"形|追加の","fact":"名|事実","failed":"動|失敗した","fair":"形|公平な","familiar":"形|なじみのある","fare":"名|運賃","fasten":"動|締める","fault":"名|過ち","favor":"名|お願い","favorite":"形|お気に入りの","fee":"名|料金","feel":"動|感じる","feeling":"名|気持ち","feelings":"名|感情","felt":"動|感じた","few":"形|少数の","figure":"動|考える","fill":"動|満たす","find":"動|見つける","fine":"形|元気な","finish":"動|終える","finished":"動|終えた","firm":"形|しっかりした","first":"副|最初に","fit":"動|合う","fix":"動|直す","flight":"名|フライト","floor":"名|床・階","flu":"名|インフルエンザ","fluently":"副|流ちょうに","follow":"動|ついていく","following":"形|次の","fond":"形|好きで","forecast":"名|予報","foreign":"形|外国の","forget":"動|忘れる","forgot":"動|忘れた","forward":"副|前へ","frankly":"副|率直に","free":"形|自由な・無料の","fresh":"形|新鮮な","friendly":"形|親しみやすい","front":"名|前","full":"形|いっぱいの","fully":"副|完全に","funny":"形|おもしろい","further":"副|さらに","gather":"動|集まる","general":"形|一般の","generally":"副|たいてい","gift":"名|贈り物","given":"動|与えられた","glad":"形|うれしい","glance":"名|ちらっと見ること","grand":"形|壮大な","granted":"動|認められた","grateful":"形|感謝して","gratitude":"名|感謝","guess":"動|推測する","gym":"名|ジム","hair":"名|髪","haircut":"名|散髪","half":"名|半分","handle":"動|扱う","hang":"動|かける","happen":"動|起こる","happened":"動|起こった","happens":"動|起こる","happier":"形|より幸せな","hard":"形|難しい・かたい","harder":"副|もっと懸命に","hardly":"副|ほとんど〜ない","hate":"動|嫌う","headache":"名|頭痛","heard":"動|聞いた","heavy":"形|重い","hesitate":"動|ためらう","highway":"名|高速道路","history":"名|歴史","hold":"動|持つ","holidays":"名|休日","homework":"名|宿題","honest":"形|正直な","honestly":"副|正直に","hope":"動|望む","hoped":"動|望んだ","hospital":"名|病院","humid":"形|蒸し暑い","hungry":"形|空腹の","hurry":"動|急ぐ","hurt":"動|痛む","hurts":"動|痛む","idea":"名|考え","ideas":"名|考え","important":"形|重要な","impossible":"形|不可能な","impressed":"形|感心した","impression":"名|印象","improve":"動|改善する","include":"動|含む","included":"動|含まれた","inconvenience":"名|不便","increased":"動|増えた","inform":"動|知らせる","information":"名|情報","informed":"動|知らされた","instead":"副|代わりに","insurance":"名|保険","interested":"形|興味がある","interesting":"形|おもしろい","interrupt":"動|さえぎる","interview":"名|面接","introduce":"動|紹介する","invitation":"名|招待","issue":"名|問題","item":"名|品物","job":"名|仕事","join":"動|加わる","joke":"名|冗談","judge":"動|判断する","judging":"動|判断する","judgment":"名|判断","jump":"動|跳ぶ","keeping":"動|保つ","kept":"動|保った","kidding":"動|冗談を言う","kind":"名|種類・親切な","kindly":"副|親切に","kindness":"名|親切","knew":"動|知っていた","known":"動|知られた","knows":"動|知っている","language":"名|言語","larger":"形|より大きい","last":"形|最後の","lately":"副|最近","later":"副|あとで","laughing":"動|笑っている","lead":"動|導く","learn":"動|学ぶ","learned":"動|学んだ","learning":"動|学ぶ","least":"形|最小の","leave":"動|去る・置く","leaves":"動|去る","leaving":"動|去る","left":"動|去った","lending":"動|貸す","less":"副|より少なく","life":"名|人生","light":"名|明かり","limit":"名|限度","line":"名|列・線","list":"名|リスト","listen":"動|聞く","listened":"動|聞いた","live":"動|住む","lived":"動|住んでいた","lock":"動|鍵をかける","locked":"動|鍵がかかった","longer":"副|もっと長く","lose":"動|失う","loss":"名|喪失","lost":"形|道に迷った","loud":"形|大きな音の","louder":"形|より大きな音の","love":"動|愛する","loved":"動|愛した","low":"形|低い","lower":"形|より低い","luck":"名|運","luckily":"副|運よく","luggage":"名|荷物","lunch":"名|昼食","lying":"動|うそをつく・横たわる","made":"動|作った","makes":"動|作る","making":"動|作る","manage":"動|なんとかやる","manager":"名|管理者","mark":"名|印","married":"形|結婚した","matter":"名|問題","matters":"動|重要だ","may":"助|〜かもしれない","maybe":"副|たぶん","meal":"名|食事","mean":"動|意味する","meaning":"名|意味","means":"動|意味する","meant":"動|意味した","meantime":"名|その間","meanwhile":"副|その間に","medicine":"名|薬","mention":"動|言及する","message":"名|伝言","met":"動|会った","middle":"名|真ん中","midnight":"名|真夜中","might":"助|〜かもしれない","mildly":"副|穏やかに","minute":"名|分","minutes":"名|分","miss":"動|逃す・恋しい","missed":"動|逃した","mistake":"名|間違い","mistaken":"形|思い違いの","mistakes":"名|間違い","misunderstanding":"名|誤解","mix":"動|混ぜる","mixed":"形|混ざった","moment":"名|瞬間","money":"名|お金","mood":"名|気分","morning":"名|朝","most":"副|最も","move":"動|動く","moved":"動|引っ越した・感動した","moving":"動|引っ越す","museum":"名|博物館","must":"助|〜しなければならない","mustn't":"助|〜してはいけない","myself":"代|私自身","near":"前|〜の近くに","nearest":"形|最も近い","needless":"形|不必要な","needn't":"助|〜する必要はない","neither":"副|〜もまた(ない)","nervous":"形|緊張した","news":"名|知らせ","nobody":"代|だれも〜ない","noise":"名|騒音","noisy":"形|うるさい","none":"代|何も〜ない","noon":"名|正午","note":"名|メモ","nothing":"代|何も〜ない","noticed":"動|気づいた","nowhere":"副|どこにも〜ない","number":"名|番号","nurse":"名|看護師","obviously":"副|明らかに","occasion":"名|機会","occurred":"動|起こった","offense":"名|気を悪くすること","offer":"動|申し出る","office":"名|事務所","often":"副|よく","once":"副|一度","opening":"名|開店","opinion":"名|意見","opportunity":"名|機会","opposed":"形|反対して","option":"名|選択肢","options":"名|選択肢","order":"動|注文する","ordered":"動|注文した","other":"形|ほかの","ought":"助|〜すべきだ","outside":"副|外で","owe":"動|借りがある","own":"形|自分の","package":"名|小包","packed":"形|満員の","pain":"名|痛み","parents":"名|両親","parking":"名|駐車","part":"名|部分","particularly":"副|特に","party":"名|パーティー","pass":"動|通る・渡す","passing":"動|通り過ぎる","passport":"名|パスポート","past":"前|〜を過ぎて","patience":"名|忍耐","paying":"動|支払う","pays":"動|支払う","per":"前|〜につき","perfect":"形|完璧な","person":"名|人","personally":"副|個人的に","pharmacy":"名|薬局","photo":"名|写真","photos":"名|写真","pick":"動|選ぶ・拾う","picture":"名|絵・写真","piece":"名|1つ・かけら","place":"名|場所","places":"名|場所","planning":"動|計画する","plans":"名|計画","platform":"名|ホーム","play":"動|遊ぶ・演奏する","pleased":"形|うれしい","pleasure":"名|喜び","plenty":"名|たくさん","point":"名|要点","policy":"名|方針","position":"名|立場","positive":"形|前向きな","possible":"形|可能な","possibly":"副|もしかして","post":"動|投稿する","postpone":"動|延期する","postponed":"動|延期した","postponing":"動|延期する","practice":"動|練習する","presentations":"名|発表","pressure":"名|圧力","presume":"動|推測する","price":"名|値段","prices":"名|値段","problem":"名|問題","proceed":"動|進む","process":"名|過程","project":"名|計画","promise":"動|約束する","promotion":"名|昇進","prompt":"形|迅速な","pronounce":"動|発音する","pronunciation":"名|発音","propose":"動|提案する","proud":"形|誇りに思う","public":"形|公共の","purpose":"名|目的","push":"動|押す","quality":"名|質","quarter":"名|4分の1","question":"名|質問","questions":"名|質問","quick":"形|速い","quickly":"副|すばやく","quiet":"形|静かな","quieter":"形|より静かな","quit":"動|やめる","quite":"副|かなり","rains":"動|雨が降る","rarely":"副|めったに〜ない","rate":"名|率","rather":"副|むしろ","reach":"動|届く","reached":"動|届いた","realize":"動|気づく","realized":"動|気づいた","reasonable":"形|手ごろな","receipt":"名|領収書","recommend":"動|勧める","recommendations":"名|推薦","recommended":"動|勧めた","reconsider":"動|考え直す","record":"名|記録","recovery":"名|回復","refill":"名|おかわり","refrain":"動|控える","refund":"名|返金","regard":"名|敬意","regardless":"副|それでも","regards":"名|よろしくという挨拶","regret":"名|後悔","relax":"動|くつろぐ","relief":"名|安心","relieved":"形|ほっとした","reluctant":"形|気が進まない","remains":"動|残る","remember":"動|覚えている","reminds":"動|思い出させる","remove":"動|取り除く","renovation":"名|改装","rent":"名|家賃","repeat":"動|繰り返す","reply":"名|返事","report":"名|報告","request":"名|依頼","reschedule":"動|日程を変える","reservation":"名|予約","reserved":"形|予約済みの","response":"名|返事","responsibility":"名|責任","responsible":"形|責任がある","rest":"名|休息","restroom":"名|トイレ","result":"名|結果","results":"名|結果","return":"動|戻る","review":"名|見直し","reviewed":"動|見直した","reviewing":"動|見直す","ride":"動|乗る","riding":"動|乗る","right":"形|正しい","risks":"名|危険","risky":"形|危険な","rush":"名|大急ぎ","safe":"形|安全な","safety":"名|安全","sale":"名|セール","sales":"名|売上","salty":"形|塩辛い","same":"形|同じ","satisfied":"形|満足した","save":"動|節約する・保存する","schedule":"名|予定","scheduled":"動|予定された","seat":"名|席","seats":"名|席","secret":"名|秘密","seeing":"動|会う・見る","seem":"動|〜のようだ","seems":"動|〜のようだ","seen":"動|見た","selected":"動|選ばれた","sell":"動|売る","send":"動|送る","sense":"名|感覚","separately":"副|別々に","serious":"形|まじめな・深刻な","seriously":"副|本気で","served":"動|出された","service":"名|サービス","settled":"動|解決した","shame":"名|残念なこと","share":"動|分け合う","shock":"名|衝撃","shopping":"名|買い物","short":"形|短い","shortly":"副|まもなく","show":"動|見せる","showed":"動|見せた","shower":"名|シャワー","shy":"形|恥ずかしがりの","sick":"形|病気の","sightseeing":"名|観光","sign":"名|看板・サイン","signature":"名|署名","simple":"形|簡単な","since":"接|〜以来","sincere":"形|誠実な","single":"形|ひとつの","situation":"名|状況","size":"名|大きさ","sleep":"動|眠る","sleepy":"形|眠い","slept":"動|眠った","slow":"形|遅い","slower":"形|より遅い","slowly":"副|ゆっくり","smaller":"形|より小さい","smart":"形|賢い","smells":"動|においがする","smile":"名|笑顔","smoke":"動|たばこを吸う","smoking":"名|喫煙","solution":"名|解決策","someone":"代|だれか","sore":"形|ひりひり痛い","sounds":"動|〜に聞こえる","souvenir":"名|おみやげ","space":"名|空間","spare":"形|予備の","special":"形|特別な","specialty":"名|名物","speech":"名|スピーチ","speed":"名|速度","spell":"動|つづる","spend":"動|過ごす・使う","spicy":"形|辛い","spilled":"動|こぼした","split":"動|分ける","stamps":"名|切手","stand":"動|立つ・耐える","start":"動|始める","started":"動|始まった","starts":"動|始まる","status":"名|状況","stay":"動|滞在する","stayed":"動|滞在した","staying":"動|滞在する","step":"名|歩み","stick":"動|くっつく","stock":"名|在庫","stomach":"名|おなか","stomachache":"名|腹痛","stopped":"動|止まった","stops":"動|止まる","store":"名|店","story":"名|話","straight":"副|まっすぐ","street":"名|通り","strictly":"副|厳密に","strong":"形|強い","stuck":"形|動けなくなった","student":"名|学生","studied":"動|勉強した","success":"名|成功","such":"形|そのような","suggest":"動|提案する","summary":"名|要約","summer":"名|夏","support":"名|支援","suppose":"動|〜と思う","supposed":"動|〜することになっている","sure":"形|確かな","surprise":"名|驚き","surprised":"形|驚いた","suspect":"動|疑う","sweet":"形|甘い","swim":"動|泳ぐ","system":"名|システム","tab":"名|勘定書","table":"名|テーブル","taken":"動|取られた","takes":"動|かかる","taking":"動|取る","talk":"動|話す","talking":"動|話している","taste":"名|味","tastes":"動|味がする","tax":"名|税金","teacher":"名|先生","tears":"名|涙","technical":"形|技術的な","teeth":"名|歯","tend":"動|〜しがちだ","terms":"名|条件","terrible":"形|ひどい","therefore":"副|したがって","these":"代|これら","thinking":"動|考えている","thirsty":"形|のどが渇いた","though":"接|〜だけれども","thought":"動|思った","thoughts":"名|考え","throat":"名|のど","through":"前|〜を通して","ticket":"名|チケット","tied":"形|縛られた","times":"名|回","tip":"名|チップ・助言","tired":"形|疲れた","together":"副|一緒に","told":"動|言った","tongue":"名|舌","tonight":"副|今夜","took":"動|取った","torn":"形|破れた","total":"名|合計","touch":"動|触れる","tough":"形|困難な","tourist":"名|観光客","town":"名|町","traffic":"名|交通","train":"名|電車","transfer":"動|乗り換える","travel":"動|旅行する","traveling":"動|旅行する","trick":"名|いたずら","tried":"動|試した","trip":"名|旅行","trouble":"名|面倒","true":"形|本当の","trust":"動|信頼する","truth":"名|真実","trying":"動|試みる","turn":"動|曲がる","turned":"動|曲がった","turns":"動|変わる","twice":"副|2回","umbrella":"名|傘","under":"前|〜の下に","understand":"動|理解する","understanding":"名|理解","unforeseen":"形|予期しない","unfortunately":"副|残念ながら","unless":"接|〜でない限り","until":"前|〜まで","updates":"名|最新情報","upset":"形|動揺した","use":"動|使う","used":"動|使った","usual":"形|いつもの","usually":"副|たいてい","vacation":"名|休暇","vegetables":"名|野菜","vegetarian":"名|菜食主義者","venue":"名|会場","view":"名|景色","visit":"動|訪れる","visitor":"名|訪問者","voice":"名|声","wake":"動|目が覚める","walk":"動|歩く","walking":"動|歩く","wallet":"名|財布","wanted":"動|欲しかった","warm":"形|暖かい","wash":"動|洗う","watch":"動|見る","wear":"動|着る","weather":"名|天気","wedding":"名|結婚式","week":"名|週","weekend":"名|週末","weekends":"名|週末","weeks":"名|週","weight":"名|体重","welcome":"形|歓迎される","went":"動|行った","were":"動|〜だった","whatever":"代|何でも","whenever":"接|〜するときはいつでも","wherever":"接|どこでも","whether":"接|〜かどうか","which":"代|どの","while":"接|〜の間","whole":"形|全体の","whose":"代|だれの","wife":"名|妻","willing":"形|喜んで〜する","win":"動|勝つ","window":"名|窓","windy":"形|風が強い","wine":"名|ワイン","wish":"動|願う","wishes":"名|願い","wishing":"動|願う","without":"前|〜なしで","woke":"動|目が覚めた","wonder":"動|〜かなと思う","wonderful":"形|すばらしい","wondering":"動|〜かなと思う","worried":"形|心配した","worry":"動|心配する","worse":"形|より悪い","worst":"形|最悪の","worth":"形|〜の価値がある","wrap":"動|包む","write":"動|書く","writing":"動|書く","wrong":"形|間違った","yet":"副|まだ","yourself":"代|あなた自身","meeting":"名|会議・会うこと","station":"名|駅","mind":"名|気にする・心","plan":"名|計画","ready":"形|準備ができた","rain":"名|雨","raining":"動|雨が降っている","taxi":"名|タクシー","phone":"名|電話","pay":"動|支払う","hear":"動|聞こえる","meet":"動|会う","keep":"動|保つ","sunny":"形|晴れた","snow":"名|雪","snowing":"動|雪が降っている","season":"名|季節","spring":"名|春","winter":"名|冬","late":"形|遅い","weekday":"名|平日"};
+function gloss(en){const seen={},out=[];(en.toLowerCase().match(/[a-z]+(?:'[a-z]+)?/g)||[]).forEach(w=>{if(WD[w]&&!seen[w]){seen[w]=1;const q=WD[w].split("|");out.push(`<span class="gl"><b>${w}</b><i>${q[0]}</i>${q[1]}</span>`)}});return out.length?`<div class="glbox">${out.join("")}</div>`:""}
 const app=$("#app");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -260,6 +275,14 @@ function lvStats(){
   }
   return s;
 }
+
+/* ===== 新ルール（v:3）：テストは1レベル・10問。平均点は同じレベルの直近10回 ===== */
+const TQ=10;
+const ptsOf=x=>x.total?Math.round(x.correct/x.total*100):0;
+const avgPts=a=>a.length?Math.round(a.reduce((s,x)=>s+ptsOf(x),0)/a.length*10)/10:null;
+const isNew=x=>x.v===3&&x.mode==="test";
+function lvTests(l){return store.get(HK,[]).filter(x=>isNew(x)&&x.level===l)}
+function lvAvg(l,extra){const a=lvTests(l);if(extra)a.push(extra);const b=a.slice(-10);return{n:b.length,avg:avgPts(b)}}
 
 /* ===== 発音 ===== */
 const IS_ANDROID=/Android/i.test(navigator.userAgent||"");
@@ -381,11 +404,10 @@ $("#ttl").onclick=()=>{closeMenu();guardTest(home)};
 /* ===== ホーム ===== */
 /* ===== 今週の目標 ===== */
 const GK="nomu_goal_v1";
-function newGoal(o){return Object.assign({until:new Date(2026,11,20,18,0).getTime(),pracT:300,lv:1,qT:150,accT:90,reward:"1500HP",start:Date.now(),prac:0,q:0,ok:0,done:{}},o||{})}
+function newGoal(o){return Object.assign({until:new Date(2026,11,20,18,0).getTime(),pracT:300,lv:1,qT:150,accT:90,avgT:80,reward:"1500HP",start:Date.now(),prac:0,q:0,ok:0,done:{}},o||{})}
 function goalBackfill(g){
-  const d=store.get(DK,{days:{}});g.prac=0;g.q=0;g.ok=0;
+  const d=store.get(DK,{days:{}});g.prac=0;
   for(let t=new Date(g.start);t<=new Date();t.setDate(t.getDate()+1))g.prac+=(d.days||{})[dayKey(t)]||0;
-  store.get(HK,[]).forEach(x=>{if(x.v===2&&x.t>=g.start&&x.lv&&x.lv[g.lv]){g.q+=x.lv[g.lv][0];g.ok+=x.lv[g.lv][1]}});
 }
 function getGoal(){
   let g=store.get(GK,null);
@@ -393,13 +415,16 @@ function getGoal(){
     const st=new Date();st.setHours(0,0,0,0);
     g=newGoal({start:st.getTime(),setAt:Date.now()});
     goalBackfill(g);goalCheck(g,true);store.set(GK,g);
+  }else if(g.avgT==null){
+    /* 古い目標（正解率ルール）を、平均点ルールに引き継ぐ。練習の数・達成済みの印はそのまま */
+    g.avgT=g.accT||80;store.set(GK,g);
   }
   return g;
 }
 function goalCheck(g,quiet){
   const msgs=[];
   if(!g.done.prac&&g.prac>=g.pracT){g.done.prac=Date.now();msgs.push("🎉 「練習 "+g.pracT+"語」を達成！")}
-  if(!g.done.test&&g.q>=g.qT&&g.q>0&&g.ok/g.q*100>=g.accT){g.done.test=Date.now();msgs.push("🎉 「レベル"+g.lv+" テスト」を達成！")}
+  if(!g.done.test){const a=lvAvg(g.lv);if(a.n>=10&&a.avg>=g.avgT){g.done.test=Date.now();msgs.push("🎉 「レベル"+g.lv+" テスト」を達成！")}}
   if(!g.done.all&&g.done.prac&&g.done.test){g.done.all=Date.now();msgs.push("🏆 全部達成！成功報酬 "+g.reward+" ゲット！")}
   if(!quiet&&msgs.length)goalToast(msgs[msgs.length-1]);
 }
@@ -410,25 +435,24 @@ function goalToast(t){
 function goalCount(kind,lv,ok){
   const g=getGoal();if(Date.now()>g.until&&!g.done.all)return;
   if(kind==="prac")g.prac++;
-  else if(lv===g.lv){g.q++;if(ok)g.ok++}
   goalCheck(g);store.set(GK,g);
 }
 function goalHTML(){
   const g=getGoal(),now=Date.now(),left=g.until-now,over=left<=0&&!g.done.all;
-  const pp=Math.min(100,Math.round(g.prac/g.pracT*100)),acc=g.q?Math.round(g.ok/g.q*1000)/10:0;
-  const qp=Math.min(100,Math.round(g.q/g.qT*100));
+  const pp=Math.min(100,Math.round(g.prac/g.pracT*100)),la=lvAvg(g.lv),acc=la.avg;
+  const qp=Math.min(100,Math.round(la.n/10*100));
   const u=new Date(g.until),sd=new Date(g.setAt||g.start),sdt='<div style="text-align:right;font-size:11px;color:var(--sub);margin-top:4px">設定日 '+(sd.getMonth()+1)+"/"+sd.getDate()+"</div>";
   const lt=over?"期限が過ぎました":"あと "+(left>=864e5?Math.floor(left/864e5)+"日 ":"")+Math.floor(left%864e5/36e5)+"時間 "+Math.floor(left%36e5/6e4)+"分";
-  const qOk=g.q>=g.qT,aOk=g.q>0&&acc>=g.accT;
+  const qOk=la.n>=10,aOk=la.n>0&&acc>=g.avgT;
   return `<div class="card goal ${g.done.all?"all":""}"><b>🎯 今週の目標</b>
    <div class="sub">${u.getMonth()+1}月${u.getDate()}日（${DOW[u.getDay()]}）${pad(u.getHours())}:${pad(u.getMinutes())} まで　<b style="color:${over?"var(--ng)":"#c47f00"}">${lt}</b></div>
    <div class="gi ${g.done.prac?"done":""}"><div class="gt"><span>📖 練習 ${g.pracT}語</span>${g.done.prac?'<span class="gb">🎉 達成！</span>':""}</div>
     <div class="gn"><b>${g.prac}</b> / ${g.pracT}語</div><div class="bar"><i style="width:${pp}%"></i></div>${sdt}</div>
-   <div class="gi ${g.done.test?"done":""}"><div class="gt"><span>📝 レベル${g.lv} テスト ${g.qT}問以上・正解率${g.accT}%以上</span>${g.done.test?'<span class="gb">🎉 達成！</span>':""}</div>
-    <div class="gn"><b>${g.q}</b> / ${g.qT}問　正解率 <b style="font-size:20px">${g.q?acc+"%":"—"}</b></div>
+   <div class="gi ${g.done.test?"done":""}"><div class="gt"><span>📝 レベル${g.lv} テスト 直近10回の平均 ${g.avgT}点以上</span>${g.done.test?'<span class="gb">🎉 達成！</span>':""}</div>
+    <div class="gn">平均 <b style="font-size:20px">${la.n?acc+"点":"—"}</b>　（<b>${la.n}</b> / 10回）</div>
     <div class="bar"><i style="width:${qp}%"></i></div>
-    <div class="gc ${qOk?"y":""}">${qOk?"✅":"⬜"} 問題数 ${g.q}/${g.qT}問</div>
-    <div class="gc ${aOk?"y":""}">${aOk?"✅":"⬜"} 正解率 ${g.q?acc+"%":"—"}（目標 ${g.accT}%）</div>${sdt}</div>
+    <div class="gc ${qOk?"y":""}">${qOk?"✅":"⬜"} テスト回数 ${la.n}/10回（10回そろうと判定）</div>
+    <div class="gc ${aOk?"y":""}">${aOk?"✅":"⬜"} 平均点 ${la.n?acc+"点":"—"}（目標 ${g.avgT}点）</div>${sdt}</div>
    ${g.done.all?`<div class="gwin">🏆🎉 全部達成！おめでとう！🎉🏆<br>成功報酬 ${esc(g.reward)} ゲット！<small>${fmt(g.done.all)} 達成</small></div><div style="text-align:right;font-size:11px;color:var(--sub);margin-top:4px">※ 達成項目が1つの場合は、成功報酬 半分</div>`:`<div class="gprize"><div class="gp1">🎁 成功報酬 🎁</div><div class="gp2">${esc(g.reward)}</div><div class="gp3">全項目を達成するともらえます！</div></div><div style="text-align:right;font-size:11px;color:var(--sub);margin-top:4px">※ 達成項目が1つの場合は、成功報酬 半分</div>`}
    ${over?'<div class="note" style="color:var(--ng)">今回の目標は期限切れです。新しい目標を作りましょう。</div>':""}
    <button class="btn ghost" id="gedit" style="margin-top:10px">✏️ 目標を設定しなおす</button></div>`;
@@ -440,8 +464,7 @@ function goalEdit(){
    <label>いつまで</label><input type="datetime-local" id="gu" value="${v}">
    <label>練習（語）</label><input type="number" id="gp" min="1" value="${g.pracT}">
    <label>テストのレベル</label><select id="gl">${LVS.map(l=>`<option value="${l}" ${l===g.lv?"selected":""}>レベル${l} ${LVN[l]}</option>`).join("")}</select>
-   <label>テストの問題数（以上）</label><input type="number" id="gq" min="1" value="${g.qT}">
-   <label>テストの正解率（％以上）</label><input type="number" id="ga" min="1" max="100" value="${g.accT}">
+   <label>テストの平均点（点以上・同じレベルの直近10回）</label><input type="number" id="ga" min="1" max="100" value="${g.avgT}">
    <label>成功報酬</label><input type="text" id="gr" maxlength="30" value="${esc(g.reward)}">
    <button class="btn" id="gsave" style="margin-top:14px">保存する</button>
    <button class="btn ghost" id="gcan" style="margin-top:8px">やめる</button></div>`;
@@ -450,16 +473,16 @@ function goalEdit(){
     const t=new Date($("#gu").value).getTime();
     if(!t||t<=Date.now()){alert("期限は、これから先の日時にしてください");return}
     const st=new Date();st.setHours(0,0,0,0);
-    const ng=newGoal({start:st.getTime(),setAt:Date.now(),until:t,pracT:Math.max(1,+$("#gp").value||1),lv:+$("#gl").value,qT:Math.max(1,+$("#gq").value||1),accT:Math.min(100,Math.max(1,+$("#ga").value||1)),reward:$("#gr").value.trim()||"ごほうび"});
+    const ng=newGoal({start:st.getTime(),setAt:Date.now(),until:t,pracT:Math.max(1,+$("#gp").value||1),lv:+$("#gl").value,avgT:Math.min(100,Math.max(1,+$("#ga").value||1)),reward:$("#gr").value.trim()||"ごほうび"});
     goalBackfill(ng);goalCheck(ng,true);store.set(GK,ng);
     home();
   };
 }
 function home(){
   clearT();
-  const n=reviewItems().length,h=store.get(HK,[]).length,ps=pracStats(),ls=lvStats();
-  const lvRows=LVS.map(l=>{const a=ls[l][0],c=ls[l][1],pct=a?Math.round(c/a*100):0;
-    return `<div class="lr"><span>${lvBadge(l)} <span class="sub">${LVN[l]}</span></span><span class="a">${a?`回答 ${a}問`:"まだ回答なし"}</span><span class="p" style="color:${a?LVC[l]:"var(--sub)"}">${a?pct+"%":"—"}</span><div class="b"><i style="width:${pct}%;background:${LVC[l]}"></i></div></div>`}).join("");
+  const n=reviewItems().length,h=store.get(HK,[]).length,ps=pracStats();
+  const lvRows=LVS.map(l=>{const v=lvAvg(l),a=v.n,pct=a?Math.round(v.avg):0;
+    return `<div class="lr"><span>${lvBadge(l)} <span class="sub">${LVN[l]}</span></span><span class="a">${a?`直近${a}回の平均`:"まだテストなし"}</span><span class="p" style="color:${a?LVC[l]:"var(--sub)"}">${a?v.avg+"点":"—"}</span><div class="b"><i style="width:${pct}%;background:${LVC[l]}"></i></div></div>`}).join("");
   app.innerHTML=`
   <div class="sub">日常英会話 ${P.length}フレーズ・レベル1〜7</div>
   ${STORE_OK?"":'<div class="card" style="border:2px solid var(--ng)"><b style="color:var(--ng)">⚠️ このスマホでは、記録が自動で保存されません</b><div class="sub">アプリを閉じると、練習や成績の記録が消えます。終わったら、下の「記録のバックアップ」で保存してください。</div><button class="btn" id="gb1" style="margin-top:8px">💾 今すぐ記録を保存する</button></div>'}
@@ -473,14 +496,14 @@ function home(){
    <button class="btn" id="g1">レベルを選んではじめる</button></div>
   <div class="card"><b>🔄 逆練習モード（日本語→英語）</b><p class="sub">①意味（日本語） → ②綴り → ③発音 の順で覚えます。順番は毎回ランダムです。</p>
    <button class="btn" id="g6">レベルを選んではじめる</button></div>
-  <div class="card"><b>📝 テストモード（英語⇄日本語）</b><p class="sub">「英語を聞いて意味を選ぶ問題」と「日本語を見て英文を選ぶ問題」が、ランダムに混ざって出ます。日本語→英語の問題は、正解のときだけ発音が流れます。最後に「○問中○問正解」で採点します。</p>
+  <div class="card"><b>📝 テストモード（英語⇄日本語）</b><p class="sub">「英語を聞いて意味を選ぶ問題」と「日本語を見て英文を選ぶ問題」が、ランダムに混ざって出ます。日本語→英語の問題は、正解のときだけ発音が流れます。1回は10問、レベルを1つ選んで受けます。最後に「10問中○問正解」で採点し、同じレベルの直近10回の平均点を出します。</p>
    <button class="btn green" id="g2">テストをはじめる</button></div>
   <div class="card"><b>🔁 間違い復習（過去30日）</b><p class="sub">${n?`復習が必要な問題が ${n}問 あります。`:"今は復習が必要な問題はありません。"}</p>
    <button class="btn green" id="g3">間違いを見る・再テスト</button></div>
 
   <div class="card"><b>🎯 レベル別のテスト成績</b>
-   <div class="sub">これまでの全テスト（復習テストを含む）の合計</div>${lvRows}
-   ${ls.skip?`<div class="note">※ レベルを7段階に変える前のテスト${ls.skip}回分は、レベル別の集計に入っていません。</div>`:""}</div>
+   <div class="sub">レベルごとの、直近10回のテストの平均点（1回10問・100点満点）</div>${lvRows}
+   <div class="note">※ 新ルール（1回10問）になる前のテストは、平均点には入りません。履歴では今までどおり見られます。</div></div>
   <div class="card"><b>📊 テスト結果の履歴</b><p class="sub">これまでのテスト ${h}回</p>
    <button class="btn ghost" id="g4">履歴を見る</button></div>
   <button class="btn ghost" id="g5">🔈 音が出ないとき（音声チェック）</button>
@@ -543,17 +566,17 @@ function renderP(sayNow){
   app.innerHTML=`
   <div class="top"><button class="back" id="bk">← ホーム</button><span class="sub">${pr.i+1} / ${n}　今日 ${today}語</span></div>
   <div class="bar"><i style="width:${(pr.i+1)/n*100}%"></i></div>
-  <div class="card">
-   <div class="center" style="margin-bottom:6px">${lvBadge(p.lv)}</div>
+  <div class="card pcard">
+   <div class="center" style="margin-bottom:2px">${lvBadge(p.lv)}</div>
    <div class="steps">${labels.map((l,k)=>`<span class="${k===s?"on":""}">${l}</span>`).join("")}</div>
    ${R?`<div class="jabox" style="font-size:24px">${esc(p.ja)}</div>
    ${s>=1?`<div class="big">${esc(p.en)}</div>`:`<div class="sub center" style="margin-top:10px">英語で何と言うか、考えてみましょう</div>`}
-   ${s===2?`<button class="speaker" data-say="${esc(p.en)}" aria-label="聞く">🔊</button><div class="sub center">発音を聞いて、まねして言ってみましょう</div>`:""}`:`
+   ${s===2?`<button class="speaker" data-say="${esc(p.en)}" aria-label="聞く">🔊</button><div class="sub center">発音を聞いて、まねして言ってみましょう</div>${gloss(p.en)}`:""}`:`
    ${s===0?`<button class="speaker" data-say="${esc(p.en)}" aria-label="聞く">🔊</button><div class="sub center">英語をよく聞いてください</div>`:""}
    ${s>=1?`<div class="big">${esc(p.en)}</div><div class="center"><button class="mini" data-say="${esc(p.en)}">🔊 発音</button></div>`:""}
-   ${s===2?`<div class="jabox">${esc(p.ja)}</div>`:""}`}
+   ${s===2?`<div class="jabox">${esc(p.ja)}</div>${gloss(p.en)}`:""}`}
   </div>
-  <div class="row"><button class="btn ghost" id="pv">← 前へ</button><button class="btn" id="nx">${s===2?"次のフレーズ →":"次へ →"}</button></div>
+  <div class="row pnav"><button class="btn ghost" id="pv">← 前へ</button><button class="btn" id="nx">${s===2?"次のフレーズ →":"次へ →"}</button></div>
   <button class="btn ghost" id="fin">🏁 練習を終了（メニューへ）</button>`;
   wireSpeak(app);
   $("#bk").onclick=()=>{clearT();home()};
@@ -595,26 +618,24 @@ function sndFinish(r){
 function nextP(){pochi();if(pr.step<2)pr.step++;else{pr.i++;pr.step=0}renderP(true)}
 
 /* ===== テスト ===== */
-let T=null,tcnt=10;
+let T=null;
 function testSetup(){
   clearT();
-  const sel=new Set((store.get(TK,[])||[]).filter(l=>LVS.includes(l)));
+  let cur=((store.get(TK,[])||[]).filter(l=>LVS.includes(l)))[0]||0;
   const draw=()=>{
+    const v=cur?lvAvg(cur):null;
     app.innerHTML=`<div class="top"><button class="back" id="bk">← ホーム</button></div>
-    <h1>テストの問題数</h1><div class="sub">英語→日本語と日本語→英語の問題が、ランダムに混ざって出ます。</div>
-    <div class="counts">${[3,5,10,20,50,100,200].map(n=>`<button data-n="${n}" class="${n===tcnt?"on":""}">${n}問</button>`).join("")}</div>
-    <h1 style="font-size:17px">出題するレベル</h1><div class="sub">学びたいレベルを押して選びます（複数OK・もう一度押すと外れます）。</div>${levelChips("lc",sel)}
-    <button class="btn" id="go" ${sel.size?"":"disabled"}>${sel.size?"スタート":"レベルを選んでください"}</button>
-    <div class="note">採点のあと「テスト終了」を押したテストだけが、履歴と成績の合計に入ります。途中でやめた場合は、どちらにも残りません。</div>`;
+    <h1>テストを受けるレベル</h1><div class="sub">1回のテストは10問です。レベルを1つ選んでください。英語→日本語と日本語→英語の問題が、ランダムに混ざって出ます。</div>
+    <div class="chips" id="lc">${LVS.map(l=>`<button class="chip ${cur===l?"on":""}" data-lv="${l}" style="--c:${LVC[l]}">レベル${l}<small>${LVN[l]}</small></button>`).join("")}</div>
+    ${cur?`<div class="card center"><div class="sub">レベル${cur}の直近10回の平均点</div><div class="big" style="font-size:34px;margin:2px 0">${v.n?v.avg+"点":"—"}</div><div class="sub">${v.n?`（直近${v.n}回）`:"まだテストの記録がありません"}</div></div>`:""}
+    <button class="btn" id="go" ${cur?"":"disabled"}>${cur?"スタート（10問）":"レベルを選んでください"}</button>
+    <div class="note">採点のあと「テスト終了」を押したテストだけが、履歴と平均点に入ります。途中でやめた場合は、どちらにも残りません。</div>`;
     $("#bk").onclick=home;
-    document.querySelectorAll(".counts button[data-n]").forEach(b=>b.onclick=()=>{tcnt=+b.dataset.n;draw()});
-    wireChips("lc",sel,()=>{store.set(TK,[...sel]);draw()},true);
+    document.querySelectorAll("#lc .chip").forEach(b=>b.onclick=()=>{cur=+b.dataset.lv;store.set(TK,[cur]);draw()});
     $("#go").onclick=()=>{
-      if(!sel.size)return;
-      store.set(TK,[...sel]);
-      const pool=P.filter(p=>sel.has(p.lv));
-      let list=[];while(list.length<tcnt)list=list.concat(shuffle(pool));
-      startTest(list.slice(0,tcnt),"test",[...sel].sort());
+      if(!cur)return;
+      store.set(TK,[cur]);
+      startTest(shuffle(P.filter(p=>p.lv===cur)).slice(0,TQ),"test",[cur]);
     };
   };
   draw();
@@ -690,9 +711,12 @@ function judge(){
   $("#nx").onclick=()=>{if(last)finishTest();else{T.q++;renderQ()}};
 }
 function finishTest(){
-  const total=T.list.length;
+  const total=T.list.length,isT=T.mode==="test",pts=total?Math.round(T.ok/total*100):0;
+  const av=isT?lvAvg(T.levels[0],{v:3,mode:"test",level:T.levels[0],total,correct:T.ok}):null;
   app.innerHTML=`<h1>テスト結果</h1>
-  <div class="card center"><div class="frac"><div class="num">${T.ok}問正解</div><div class="line"></div><div class="den">${total}問中</div></div></div>
+  <div class="card center"><div class="frac"><div class="num">${T.ok}問正解</div><div class="line"></div><div class="den">${total}問中</div></div>
+  ${isT?`<div style="font-size:30px;font-weight:900;color:var(--ng);margin-top:8px">${pts}点</div>
+  <div class="sub" style="margin-top:4px">レベル${T.levels[0]}の直近${av.n}回の平均　<b style="font-size:18px">${av.avg}点</b>（今回を含む）</div>`:""}</div>
   ${T.wrong.length?`<div class="card"><b>まちがえた問題（${T.wrong.length}）</b>${wrongList(T.wrong,true)}</div>`:`<div class="card empty">全問正解でした！🎉</div>`}
   <div style="height:70px"></div>
   <button class="btn" id="endb">テスト終了</button>`;
@@ -703,16 +727,17 @@ function finishTest(){
 function endTest(){
   if(T.saved)return;T.saved=true;inTest=false;
   const total=T.list.length,ls=lvStats(),h=store.get(HK,[]);
-  h.push({v:2,dir:"mix",t:Date.now(),mode:T.mode,total,correct:T.ok,levels:T.levels,lv:T.lv,wrong:T.wrong});
+  const rec={v:3,dir:"mix",t:Date.now(),mode:T.mode,total,correct:T.ok,levels:T.levels,lv:T.lv,wrong:T.wrong};
+  if(T.mode==="test")rec.level=T.levels[0];
+  h.push(rec);
   store.set(HK,h.slice(-400));
   for(let l=1;l<=NLV;l++){ls[l][0]+=T.lv[l][0];ls[l][1]+=T.lv[l][1]}
   store.set(LK,ls);
-  goalBatch(T.lv);
+  if(T.mode==="test")goalBatch();
   home();
 }
-function goalBatch(lv){
+function goalBatch(){
   const g=getGoal();if(Date.now()>g.until&&!g.done.all)return;
-  const v=lv[g.lv];if(v){g.q+=v[0];g.ok+=v[1]}
   goalCheck(g);store.set(GK,g);
 }
 function wrongList(arr,showMine){
@@ -721,20 +746,32 @@ function wrongList(arr,showMine){
 }
 
 /* ===== テスト結果の履歴 ===== */
+/* 各テストの時点での「同じレベルの直近10回の平均点」を求める */
+function histWithAvg(){
+  const by={};
+  return store.get(HK,[]).map((x,i)=>{
+    let avg=null,n=0;
+    if(isNew(x)){const a=by[x.level]=(by[x.level]||[]);a.push(x);const b=a.slice(-10);avg=avgPts(b);n=b.length}
+    return {...x,i,avg,n};
+  });
+}
 function histList(){
   clearT();
-  const h=store.get(HK,[]).map((x,i)=>({...x,i})).reverse();
+  const h=histWithAvg().reverse();
   app.innerHTML=`<div class="top"><button class="back" id="bk">← ホーム</button></div><h1>テスト結果の履歴</h1>
-  ${h.length?h.map(x=>`<button class="hrow" data-i="${x.i}"><span class="sc" style="font-size:20px;min-width:74px">${x.correct}/${x.total}</span>
-   <span><div>${x.total}問中 ${x.correct}問正解${x.mode==="review"?'<span class="tag">復習</span>':""}${x.dir==="ja2en"?'<span class="tag">日→英</span>':""}</div><div class="dt">${fmt(x.t)}</div></span></button>`).join(""):`<div class="empty">まだテストの記録がありません。<br>テストモードで挑戦してみましょう。</div>`}`;
+  ${h.length?h.map(x=>`<button class="hrow" data-i="${x.i}"><span class="sc" style="font-size:20px;min-width:74px">${ptsOf(x)}点</span>
+   <span><div>${x.total}問中 ${x.correct}問正解${x.level?` ${lvBadge(x.level)}`:""}${x.mode==="review"?'<span class="tag">復習</span>':""}${x.dir==="ja2en"?'<span class="tag">日→英</span>':""}${(!isNew(x)&&x.mode!=="review")?'<span class="tag">旧ルール</span>':""}</div>
+   <div class="dt">${fmt(x.t)}</div>${x.avg!=null?`<div class="dt">同レベル直近${x.n}回の平均 <b>${x.avg}点</b></div>`:""}</span></button>`).join(""):`<div class="empty">まだテストの記録がありません。<br>テストモードで挑戦してみましょう。</div>`}`;
   $("#bk").onclick=home;
   document.querySelectorAll(".hrow").forEach(b=>b.onclick=()=>histDetail(+b.dataset.i));
 }
 function histDetail(i){
-  const x=store.get(HK,[])[i];if(!x)return histList();
+  const x=histWithAvg()[i];if(!x)return histList();
   app.innerHTML=`<div class="top"><button class="back" id="bk">← 履歴一覧</button></div><h1>テスト結果の詳細</h1>
-  <div class="card center"><div class="sub">${fmt(x.t)}${x.mode==="review"?"（復習テスト）":""}${x.dir==="ja2en"?"（日本語→英語）":""}</div>
-   <div class="frac" style="margin-top:6px"><div class="num" style="font-size:40px">${x.correct}問正解</div><div class="line"></div><div class="den" style="font-size:30px">${x.total}問中</div></div></div>
+  <div class="card center"><div class="sub">${fmt(x.t)}${x.level?"　レベル"+x.level:""}${x.mode==="review"?"（復習テスト）":""}${x.dir==="ja2en"?"（日本語→英語）":""}</div>
+   <div class="frac" style="margin-top:6px"><div class="num" style="font-size:40px">${x.correct}問正解</div><div class="line"></div><div class="den" style="font-size:30px">${x.total}問中</div></div>
+   <div style="font-size:26px;font-weight:900;color:var(--ng);margin-top:6px">${ptsOf(x)}点</div>
+   ${x.avg!=null?`<div class="sub" style="margin-top:4px">同じレベルの直近${x.n}回の平均　<b>${x.avg}点</b></div>`:""}</div>
   ${x.wrong.length?`<div class="card"><b>まちがえた問題（${x.wrong.length}）</b>${wrongList(x.wrong,true)}</div><button class="btn green" id="rt">この間違いだけ再テスト</button>`:`<div class="card empty">全問正解でした！🎉</div>`}`;
   wireSpeak(app);
   $("#bk").onclick=histList;
